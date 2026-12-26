@@ -1,0 +1,33 @@
+{
+  "best_model": "SMOTE + RandomForest",
+  "results": {
+    "LogReg baseline": {
+      "precision": 0.8289,
+      "recall": 0.6429,
+      "f1": 0.7241,
+      "pr_auc": 0.7435,
+      "roc_auc": 0.9574
+    },
+    "SMOTE + LogReg": {
+      "precision": 0.0558,
+      "recall": 0.9184,
+      "f1": 0.1053,
+      "pr_auc": 0.7225,
+      "roc_auc": 0.97
+    },
+    "SMOTE + RandomForest": {
+      "precision": 0.8247,
+      "recall": 0.8163,
+      "f1": 0.8205,
+      "pr_auc": 0.8752,
+      "roc_auc": 0.972
+    },
+    "IsolationForest": {
+      "precision": 0.2432,
+      "recall": 0.2755,
+      "f1": 0.2584,
+      "pr_auc": 0.157,
+      "roc_auc": 0.9527
+    }
+  }
+}
